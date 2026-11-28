@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="简短描述今天的学习内容（建议50字以内）">
+<title>【学习记录】XXX课程/主题 - DayX</title>
+
+<link rel='canonical' href='http://localhost:1313/post/%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91%E8%AF%BE%E7%A8%8B%E5%AD%A6%E4%B9%A0day1/'>
+
+<link rel="stylesheet" href="/scss/style.min.51098b80cc297c94c0f57786d4a04e7372774e5993b60facf53870128a79bf73.css"><meta property='og:title' content="【学习记录】XXX课程/主题 - DayX">
+<meta property='og:description' content="简短描述今天的学习内容（建议50字以内）">
+<meta property='og:url' content='http://localhost:1313/post/%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91%E8%AF%BE%E7%A8%8B%E5%AD%A6%E4%B9%A0day1/'>
+<meta property='og:site_name' content='杨宗亿的个人博客'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='学习记录' /><meta property='article:tag' content='XXX领域' /><meta property='article:tag' content='每日复盘' /><meta property='article:published_time' content='2026-05-08T10:18:18&#43;08:00'/><meta property='article:modified_time' content='2026-05-08T10:18:18&#43;08:00'/>
+<meta name="twitter:title" content="【学习记录】XXX课程/主题 - DayX">
+<meta name="twitter:description" content="简短描述今天的学习内容（建议50字以内）">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        <figure class="site-avatar">
+                <a href="/">
+                    <img src="http://localhost:1313/portrait.jpg" 
+                        width=""
+                        height=""
+                        class="site-logo"
+                        loading="lazy"
+                        alt="Avatar">
+                </a>
+                
+            </figure>
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">杨宗亿的个人博客</a></h1>
+            <h2 class="site-description">通信工程 | Python | LLM</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><polyline points="5 12 3 12 12 3 21 12 19 12" /><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></svg>
+                
+                <span>首页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/post/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-pen-tool" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 20h4l10.5 -10.5a1.5 1.5 0 0 0 -4 -4l-10.5 10.5v4" /><line x1="13.5" y1="6.5" x2="17.5" y2="10.5" /></svg>
+                
+                <span>文章</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span>Dark Mode</span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            
+            
+            
+            <a href="/categories/%E5%AD%A6%E4%B9%A0%E6%88%90%E9%95%BF/" style="background-color: hsl(141, 60%, 84%); color: hsl(141, 60%, 15%);">
+                学习成长
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/post/%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91%E8%AF%BE%E7%A8%8B%E5%AD%A6%E4%B9%A0day1/">【学习记录】XXX课程/主题 - DayX</a>
+        </h2>
+    
+        
+        <h3 class="article-subtitle">
+            简短描述今天的学习内容（建议50字以内）
+        </h3>
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published" datetime='2026-05-08T10:18:18&#43;08:00'>Friday, May 8, 2026</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    2 minutes read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    
+
+    <section class="article-content">
+    
+    
+    <h2 id="-基本信息">📅 基本信息
+</h2><ul>
+<li><strong>学习主题</strong>：</li>
+<li><strong>学习时长</strong>： 1小时30分钟</li>
+<li><strong>学习日期</strong>： 2026-05-08</li>
+<li><strong>学习资源</strong>： 霍格沃兹学习系统-python测试开发进阶</li>
+</ul>
+<h2 id="-核心内容记录">📝 核心内容记录
+</h2><h3 id="1-openai-chatgpt-大语言模型调用方式">1. openai chatgpt 大语言模型调用方式
+</h3><p>（用 bullet 或 numbered list 整理）</p>
+<h4 id="11-命令行使用">1.1 命令行使用
+</h4><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pip install openai
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>openai api chat.completions.create -m gpt-4o-mini  -g user 一加一等于几
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>1+1<span style="color:#f92672">=</span><span style="color:#ae81ff">2</span>
+</span></span></code></pre></div><h4 id="12-通过-python-library-使用官方-sdk">1.2 通过 Python Library 使用（官方 SDK）
+</h4><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>from openai import OpenAI
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>client <span style="color:#f92672">=</span> OpenAI<span style="color:#f92672">()</span>   <span style="color:#75715e"># 默认读取环境变量 OPENAI_API_KEY</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>chat_completion <span style="color:#f92672">=</span> client.chat.completions.create<span style="color:#f92672">(</span>
+</span></span><span style="display:flex;"><span>    model<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;gpt-4o-mini&#34;</span>,
+</span></span><span style="display:flex;"><span>    messages<span style="color:#f92672">=[{</span><span style="color:#e6db74">&#34;role&#34;</span>: <span style="color:#e6db74">&#34;user&#34;</span>, <span style="color:#e6db74">&#34;content&#34;</span>: <span style="color:#e6db74">&#34;Hello world&#34;</span><span style="color:#f92672">}]</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">)</span>
+</span></span></code></pre></div><h4 id="13-通过langchain等框架使用">1.3 通过langchain等框架使用
+</h4><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>from langchain_openai import ChatOpenAI
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>llm <span style="color:#f92672">=</span> ChatOpenAI<span style="color:#f92672">(</span>
+</span></span><span style="display:flex;"><span>    model<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;gpt-4o&#34;</span>,
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># api_key=&#34;...&#34;,</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># base_url=&#34;...&#34;,</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>messages <span style="color:#f92672">=</span> <span style="color:#f92672">[</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">(</span><span style="color:#e6db74">&#34;system&#34;</span>, <span style="color:#e6db74">&#34;You are a helpful assistant that translates English to French.&#34;</span><span style="color:#f92672">)</span>,
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">(</span><span style="color:#e6db74">&#34;human&#34;</span>, <span style="color:#e6db74">&#34;I love programming.&#34;</span><span style="color:#f92672">)</span>,
+</span></span><span style="display:flex;"><span><span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>ai_msg <span style="color:#f92672">=</span> llm.invoke<span style="color:#f92672">(</span>messages<span style="color:#f92672">)</span>
+</span></span></code></pre></div><h3 id="2-chatgpt--openai-模型微调fine-tuning">2. ChatGPT / OpenAI 模型微调（Fine-tuning）
+</h3><h4 id="21-什么是微调">2.1 什么是微调？
+</h4><p>微调是通过训练超出提示范围的更多示例来改进小样本学习，让模型在大量任务上取得更好的结果。
+一旦模型经过微调，后续使用时不需要再提供那么多示例，从而节省成本并降低延迟。</p>
+<h4 id="22-微调之前的建议">2.2 微调之前的建议
+</h4><p>微调 OpenAI 模型需要投入较多时间和精力，建议优先尝试以下方法：</p>
+<ul>
+<li>提示工程（Prompt Engineering）</li>
+<li>提示链（Prompt Chaining）</li>
+<li>函数调用（Function / Tool Calling）</li>
+</ul>
+<h3 id="3-微调数据示例">3. 微调数据示例
+</h3><h4 id="31-简单文本生成微调案例">3.1 简单文本生成微调案例
+</h4><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#f92672">{</span><span style="color:#e6db74">&#34;messages&#34;</span>: <span style="color:#f92672">[</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">{</span><span style="color:#e6db74">&#34;role&#34;</span>: <span style="color:#e6db74">&#34;system&#34;</span>, <span style="color:#e6db74">&#34;content&#34;</span>: <span style="color:#e6db74">&#34;Marv 是一个既真实又讽刺的聊天机器人。&#34;</span><span style="color:#f92672">}</span>,
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">{</span><span style="color:#e6db74">&#34;role&#34;</span>: <span style="color:#e6db74">&#34;user&#34;</span>, <span style="color:#e6db74">&#34;content&#34;</span>: <span style="color:#e6db74">&#34;大写的是什么法国？&#34;</span><span style="color:#f92672">}</span>,
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">{</span><span style="color:#e6db74">&#34;role&#34;</span>: <span style="color:#e6db74">&#34;assistant&#34;</span>, <span style="color:#e6db74">&#34;content&#34;</span>: <span style="color:#e6db74">&#34;巴黎，好像每个人都不知道这一点。&#34;</span><span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">]}</span>
+</span></span></code></pre></div><h4 id="32-工具调用tool-calling微调案例">3.2 工具调用（Tool Calling）微调案例
+</h4><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#e6db74">&#34;messages&#34;</span>: <span style="color:#f92672">[</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#e6db74">&#34;role&#34;</span>: <span style="color:#e6db74">&#34;user&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#e6db74">&#34;content&#34;</span>: <span style="color:#e6db74">&#34;What is the weather in San Francisco?&#34;</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>,
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#e6db74">&#34;role&#34;</span>: <span style="color:#e6db74">&#34;assistant&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#e6db74">&#34;tool_calls&#34;</span>: <span style="color:#f92672">[</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#e6db74">&#34;id&#34;</span>: <span style="color:#e6db74">&#34;call_id&#34;</span>,
+</span></span><span style="display:flex;"><span>          <span style="color:#e6db74">&#34;type&#34;</span>: <span style="color:#e6db74">&#34;function&#34;</span>,
+</span></span><span style="display:flex;"><span>          <span style="color:#e6db74">&#34;function&#34;</span>: <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;get_current_weather&#34;</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#34;arguments&#34;</span>: <span style="color:#e6db74">&#34;{\&#34;location\&#34;: \&#34;San Francisco, USA\&#34;, \&#34;format\&#34;: \&#34;celsius\&#34;}&#34;</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">]</span>,
+</span></span><span style="display:flex;"><span>  <span style="color:#e6db74">&#34;tools&#34;</span>: <span style="color:#f92672">[</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#e6db74">&#34;type&#34;</span>: <span style="color:#e6db74">&#34;function&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#e6db74">&#34;function&#34;</span>: <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#e6db74">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;get_current_weather&#34;</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#e6db74">&#34;description&#34;</span>: <span style="color:#e6db74">&#34;Get the current weather&#34;</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#e6db74">&#34;parameters&#34;</span>: <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#e6db74">&#34;type&#34;</span>: <span style="color:#e6db74">&#34;object&#34;</span>,
+</span></span><span style="display:flex;"><span>          <span style="color:#e6db74">&#34;properties&#34;</span>: <span style="color:#f92672">{</span>
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#34;location&#34;</span>: <span style="color:#f92672">{</span> <span style="color:#e6db74">&#34;type&#34;</span>: <span style="color:#e6db74">&#34;string&#34;</span>, <span style="color:#e6db74">&#34;description&#34;</span>: <span style="color:#e6db74">&#34;The city and country, eg. San Francisco, USA&#34;</span> <span style="color:#f92672">}</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#34;format&#34;</span>: <span style="color:#f92672">{</span> <span style="color:#e6db74">&#34;type&#34;</span>: <span style="color:#e6db74">&#34;string&#34;</span>, <span style="color:#e6db74">&#34;enum&#34;</span>: <span style="color:#f92672">[</span><span style="color:#e6db74">&#34;celsius&#34;</span>, <span style="color:#e6db74">&#34;fahrenheit&#34;</span><span style="color:#f92672">]</span> <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">}</span>,
+</span></span><span style="display:flex;"><span>          <span style="color:#e6db74">&#34;required&#34;</span>: <span style="color:#f92672">[</span><span style="color:#e6db74">&#34;location&#34;</span>, <span style="color:#e6db74">&#34;format&#34;</span><span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">}</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">}</span>
+</span></span></code></pre></div><h2 id="-今日心得与复盘">💡 今日心得与复盘
+</h2><ul>
+<li><strong>最有收获的一点</strong>：</li>
+<li><strong>难点/困惑</strong>：</li>
+<li><strong>与之前知识的关联</strong>：</li>
+<li><strong>可以立刻应用的地方</strong>：</li>
+</ul>
+<h2 id="-行动计划下次要做的事">✅ 行动计划（下次要做的事）
+</h2><ul>
+<li><input disabled="" type="checkbox"> </li>
+<li><input disabled="" type="checkbox"> </li>
+<li><input disabled="" type="checkbox"> </li>
+</ul>
+<h2 id="-待跟进问题">📌 待跟进问题
+</h2><p>（记录疑问，方便后续解决）</p>
+<ol>
+<li></li>
+<li></li>
+</ol>
+<hr>
+<p><strong>完成度</strong>： ██████████ 100%</p>
+<hr>
+<h3 id="使用方法">使用方法：
+</h3><ol>
+<li>
+<p>复制以上内容，保存为新文件，例如：</p>
+<ul>
+<li><code>学习记录-测试开发课程-Day1.md</code></li>
+</ul>
+</li>
+<li>
+<p>修改 frontmatter 中的 <code>title</code>、<code>description</code>、<code>tags</code> 等。</p>
+</li>
+<li>
+<p>根据实际情况填写各部分内容。</p>
+</li>
+</ol>
+<hr>
+<p><strong>小建议</strong>（帮助你养成习惯）：</p>
+<ul>
+<li><strong>每天固定时间</strong>写学习记录（推荐晚上复盘时写）</li>
+<li>前期可以只写「核心内容记录 + 今日心得」两部分，养成习惯后再逐步完善</li>
+<li>每周做一次周总结（可以再做一个 <code>周学习复盘</code> 模板）</li>
+</ul>
+<hr>
+<p>需要我帮你<strong>调整模板</strong>吗？比如：</p>
+<ul>
+<li>简化版（适合每天快速记录）</li>
+<li>加强版（增加费曼学习法、间隔重复等）</li>
+<li>针对某个具体领域（如编程、英语、AI等）的专用模板</li>
+</ul>
+<p>或者直接告诉我你今天要记录的<strong>学习主题</strong>，我立刻帮你生成一篇完整的示范文件。</p>
+
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/">学习记录</a>
+        
+            <a href="/tags/xxx%E9%A2%86%E5%9F%9F/">XXX领域</a>
+        
+            <a href="/tags/%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/">每日复盘</a>
+        
+    </section>
+
+
+    </footer>
+
+
+    
+</article>
+
+    
+
+    
+
+     
+    
+        
+    <div class="disqus-container">
+    
+</div>
+
+<style>
+    .disqus-container {
+        background-color: var(--card-background);
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l1);
+        padding: var(--card-padding);
+    }
+</style>
+
+<script>
+    window.addEventListener('onColorSchemeChange', (e) => {
+        if (typeof DISQUS == 'object') {
+            DISQUS.reset({
+                reload: true
+            });
+        }
+    })
+</script>
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2026 杨宗亿的个人博客
+    </section>
+    
+    <section class="powerby">
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="4.0.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
+    
+
+            </main>
+        </div>
+        <script type="text/javascript" src="/ts/main.bcead1b1367f383f0b6b3723a66d4b6f164a18c02249fa46f0fdeb46e64ad3e1.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>
